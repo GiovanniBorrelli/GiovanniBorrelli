@@ -6,8 +6,10 @@ AI & Data Engineer. I focus on software engineering, data pipelines, and agentic
 - **Software & Systems:** Python, C/C++, SQL, Git, Docker
 - **Data & AI:** Applied ML, LLM orchestration, Cloud infrastructure
 
+#### Open Source
+- Contributed a configurable walk speed modifier ([PR #196](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/pull/196), shipped in [v1.0.6](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.0.6)) to [super-odyssey-pc-recomp](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp), implementing radial stick clamping in C for keyboard and controller input, menu safety checks, legacy settings compatibility, and multilingual UI strings.
 <!-- **Open Source**
-- Contributed a configurable movement/walk speed modifier (`#197`) to [super-odyssey-pc-recomp](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/pull/197) — implemented radial stick clamping in C for keyboard/controller input, menu safety checks, backward-compatible settings handling, and multi-language UI strings. --> 
+- Contributed a configurable movement/walk speed modifier (`#197`) to [super-odyssey-pc-recomp](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/pull/197) : implemented radial stick clamping in C for keyboard/controller input, menu safety checks, backward-compatible settings handling, and multi-language UI strings. --> 
     
 <p align="center"> 
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
